@@ -1,7 +1,5 @@
 # DevRel Collective Homepage
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/c9dbbb4a-5ea3-4214-bb24-3d45a83ff2d0/deploy-status)](https://app.netlify.com/sites/devrelcollective/deploys)
-
 The DevRel Collective is a collaborative effort of friendly people who want to empower each other to build a stronger, more inclusive community. For the full schpeel, [read about the project](https://github.com/devrelcollective/getting-started).
 
 ## Code of Conduct
@@ -15,6 +13,8 @@ Pull Requests are more than welcome as we coordinate efforts. Here are a few not
 ### Editing The Site
 
 This is a Hugo site, which means that most changes can be made via configuration files.
+Build it with Hugo 0.171.0, the version used by the deployment workflow.
+The configured Universal Analytics ID is retired; analytics requires a GA4 measurement ID.
 
 #### Adding new Admins
 

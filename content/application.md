@@ -1,6 +1,7 @@
 ---
 title: Application
 image: images/profile.png
+draft: false
 ---
 
 # How our Application Process Works
@@ -12,8 +13,8 @@ A brief primer on how we process and evaluate applications to join the [DevRel C
 - The Admin Team is not looking to *exclude* people, but to *include* DevRel Professionals
 
 ## The Process
-We're currently running with a very light skeleton crew on the (volunteer) admin team. and have paused application 
-<!-- 
+We're currently running with a very light skeleton crew on the (volunteer) admin team. and have paused application
+<!--
 ## The Process
 All Applicants must submit the [application form](https://devrelcollective.typeform.com/to/YnQuVJ). Once an application form is submitted, a member of the Admin team will review the application, typically within two weeks' time.
 

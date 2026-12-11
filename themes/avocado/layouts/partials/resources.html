@@ -1,7 +1,7 @@
 
 <div class="resources">
-{{ if $.Site.Data.resources }}
-  {{ $sorted := sort .Site.Data.resources }}
+{{ if hugo.Data.resources }}
+  {{ $sorted := sort hugo.Data.resources }}
   {{ range $sorted}}
     <h3>{{ .category }}</h3>
     {{ range .links }}

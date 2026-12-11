@@ -4,11 +4,11 @@
 
   <div class="row">
     <div class="col-md-4">
-      {{ if $.Site.Data }}
+      {{ if hugo.Data }}
         <h3>Location</h3>
           <p>The closest airport to</p>
           <p>
-            {{ range $.Site.Data.admins }}
+            {{ range hugo.Data.admins }}
               {{ partial "admins.html" . }}
             {{ end }}
           </p>
@@ -42,7 +42,7 @@
   </div>
     <p class="copyright">&copy; Design: <a href="https://DevRelCollective.fun">DevRelCollective</a>.</p>
     <div class="container-fluid container">
-    <p><a href="https://www.netlify.com"><img class="netlify-badge" src="https://www.netlify.com/img/global/badges/netlify-color-accent.svg"
-          alt="Deploys by Netlify" /></a></p>
+    <!-- <p><a href="https://www.netlify.com"><img class="netlify-badge" src="https://www.netlify.com/img/global/badges/netlify-color-accent.svg"
+          alt="Deploys by Netlify" /></a></p> -->
 </div>
 </footer>
